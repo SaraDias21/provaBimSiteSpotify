@@ -1,0 +1,17 @@
+
+body { margin: 0; padding: 0; }
+
+.container { 
+  display: flex; 
+  flex-direction: row; 
+  flex-wrap: wrap; 
+  background-color: #ffffff; 
+}
+
+.col-50 { width: 50%; }
+
+.logo { background-color: #000000; }
+
+.logo img { width: 150px; height: 100px; }
+
+.spotify{ font-family: 'Roboto', sans-serif; }
